@@ -58,7 +58,7 @@ while not choice == 3:
 
 
 '''#Excercise: 3
-choice  = 0
+choice = 0
 odc = 0
 evc = 0
 while not choice == 5:
@@ -71,9 +71,15 @@ while not choice == 5:
     lb = int(input("lower bound: "))
     ub = int(input("upper bound: "))
     if choice == 1:
-        print("summation: ", lb+ub)
+        sum = 0
+        for i in range(lb,ub+1):
+            sum = sum + i
+        print("summation: ",sum)
     elif choice == 2:
-        print("product: ", lb*ub)
+        psum = 1 
+        for i in range(lb,ub+1):
+            psum = psum * i
+        print("product: ",psum)
     elif choice == 3:
 
        for num in range(lb, ub+1):

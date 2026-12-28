@@ -13,9 +13,17 @@ while choice != 4:
         ITA = input("Enter item: ")
         shoplist.append(ITA)
     if choice == 2:
-        ITR = input("Enter item: ")
-        RI = int(shoplist.index(ITR))
-        shoplist.pop(RI)
+        ITR = int(input("Enter index: "))
+        ITR = ITR - 1
+        word = shoplist[ITR]
+        noe = len(word)
+        fs = word[0]
+        ls = word[noe-1]
+        word =""
+        for i in range(1,noe):
+            word= word + "-"
+        word = fs + word + ls
+        shoplist[ITR]=word
     if choice == 3:
         for index, item in enumerate(shoplist, start=1):
             print(index, ") ", item)
